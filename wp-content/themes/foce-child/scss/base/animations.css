@@ -1,0 +1,56 @@
+.section--fade {
+  opacity: 0;
+  animation: fadeUp 2s ease-out forwards;
+}
+@keyframes fadeUp {
+  0% {
+    opacity: 0;
+    transform: translateY(170px);
+  }
+  50% {
+    opacity: 0;
+    transform: translateY(170px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.banner__fade-down {
+  opacity: 0;
+  animation: fadeInDropStretch 2s ease-out forwards;
+  transform-origin: top;
+}
+@keyframes fadeInDropStretch {
+  0% {
+    opacity: 0;
+    transform: translateY(-30px) scaleY(0.75);
+  }
+  50% {
+    opacity: 0;
+    transform: translateY(-30px) scaleY(0.75);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scaleY(1);
+  }
+}
+
+.story__article::after,
+.story h2::after,
+#studio h2::before,
+#studio h2::after,
+.site-footer::after,
+.site-footer::before,
+.site-footer ul::after {
+  animation: rotationInfinie 10s linear infinite;
+}
+@keyframes rotationInfinie {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}/*# sourceMappingURL=animations.css.map */

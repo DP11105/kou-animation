@@ -1,0 +1,125 @@
+.menu__toggle {
+  position: absolute;
+  z-index: 1111;
+  width: 30px;
+  height: 24px;
+  margin-left: 700px !important;
+  margin-bottom: 20px;
+  display: block;
+  cursor: pointer;
+  background: none;
+  border: none;
+  left: 45%;
+}
+.menu__toggle.open .menu__line:nth-child(1) {
+  transform: rotate(45deg);
+  top: 10px;
+}
+.menu__toggle.open .menu__line:nth-child(2) {
+  opacity: 0;
+}
+.menu__toggle.open .menu__line:nth-child(3) {
+  transform: rotate(-45deg);
+  top: 10px;
+}
+
+.menu__line {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background-color: black;
+  transition: all 0.3s ease;
+  display: block;
+  width: 30px !important;
+  margin-top: 5px !important;
+  font-weight: 300;
+}
+.menu__line:nth-child(1) {
+  top: 0;
+}
+.menu__line:nth-child(2) {
+  top: 10px;
+}
+.menu__line:nth-child(3) {
+  top: 20px;
+}
+
+.menu__illustration {
+  position: relative;
+  width: 100%;
+}
+
+.menu__img--absolute {
+  position: absolute;
+}
+
+.menu__img--orchid {
+  left: -60px !important;
+  top: -100px !important;
+  animation: rotationInfinie 10s linear infinite;
+}
+
+.menu__img--blue-cat {
+  left: 300px;
+  animation: float 3s ease-in-out infinite;
+}
+
+.menu__img--random-flower {
+  right: -40px;
+  width: 75px;
+  animation: rotationInfinie 10s linear infinite;
+}
+
+.menu__img--flower {
+  top: 200px;
+  left: 100px;
+  animation: rotationInfinie 10s linear infinite;
+}
+
+.menu__img--cat {
+  top: 350px;
+  animation: float 3s ease-in-out infinite;
+}
+
+.menu__img--black-cat {
+  top: 200px;
+  right: 150px;
+  animation: float 3s ease-in-out infinite;
+}
+
+.menu__img--sunflower {
+  right: 200px;
+  top: -100px;
+  animation: rotationInfinie 10s linear infinite;
+}
+
+.menu__img--hibiscus {
+  width: 250px;
+  right: -80px;
+  top: 350px;
+  animation: rotationInfinie 10s linear infinite;
+}
+
+.menu-list a {
+  font-size: 45px;
+  text-align: center;
+}
+.menu-list a:hover {
+  background: url("/wp-content/themes/foce-child/scss/components/orange_characters_bg.png");
+  color: black;
+}
+
+.site-header button {
+  position: fixed;
+  top: 50px;
+}
+.site-header a {
+  position: static;
+}
+
+@media (max-width: 768px) {
+  .menu__toggle {
+    margin: auto !important;
+  }
+}/*# sourceMappingURL=menu-toggle.css.map */

@@ -1,0 +1,48 @@
+.place__image-wrapper {
+  margin-top: 100px;
+  margin-left: 150px !important;
+}
+
+.place__cloud {
+  position: relative;
+  filter: blur(15px);
+  transition: transform 5s ease-out;
+}
+
+.place__title {
+  margin-right: 70px !important;
+}
+
+.place__cloud-small {
+  bottom: 210px;
+  left: 700px;
+}
+
+.place__cloud-large {
+  left: 900px !important;
+  bottom: 440px;
+}
+
+.story #place {
+  background: url("/wp-content/themes/foce-child/scss/image_place.png");
+}
+
+@media (max-width: 768px) {
+  #place {
+    display: flex;
+    justify-content: center;
+  }
+  #place h3 {
+    width: 300px !important;
+  }
+  .place__image-wrapper {
+    margin: 0px !important;
+  }
+  .place__title {
+    font-size: 28px;
+    background-size: contain;
+  }
+  #studio h2 {
+    font-size: 28px;
+  }
+}/*# sourceMappingURL=place.css.map */

@@ -1,0 +1,43 @@
+.banner {
+  position: relative;
+  overflow: hidden;
+}
+
+.banner__logo {
+  position: absolute;
+}
+
+.banner__image {
+  display: none;
+}
+
+.banner__video {
+  transform: translateY(0);
+  transition: transform 0.1s ease-out;
+}
+
+.story h3 {
+  background: url("/wp-content/themes/foce-child/scss/orange_characters_bg.png");
+  background-repeat: no-repeat;
+  background-size: 100%;
+  background-position: center;
+  margin-top: 100px;
+}
+
+.festival-nomination__image {
+  margin-left: 12%;
+}
+
+@media (max-width: 768px) {
+  .banner__video {
+    display: none;
+  }
+  .banner__image {
+    display: block;
+    width: 100% !important;
+    height: 100%;
+  }
+  .banner {
+    min-height: 290px;
+  }
+}/*# sourceMappingURL=banner.css.map */
